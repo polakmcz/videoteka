@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videotéka – podpora a ochrana soukromí</title>
+<style>
+  :root { --bg: #ffffff; --fg: #0f172a; --muted: #475569; --accent: #0d9488; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0f172a; --fg: #e2e8f0; --muted: #94a3b8; --accent: #2dd4bf; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 -apple-system, system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 2rem; margin-bottom: 0.2em; }
+  h2 { margin-top: 2em; color: var(--accent); }
+  p, li { color: var(--fg); }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Videotéka</h1>
+<p class="muted">Vlastní videa na Apple TV, nahraná z iPhonu, iPadu nebo Macu.</p>
+
+<h2 id="podpora">Podpora</h2>
+<p>Videotéka ukládá videa do vašeho soukromého iCloudu. Na Apple TV se zobrazí, pokud je přihlášená ke stejnému Apple účtu jako zařízení, ze kterého jste videa nahráli.</p>
+<ul>
+  <li><strong>Videa se na Apple TV nezobrazují:</strong> zkontrolujte, že je Apple TV (nebo aktuální profil tvOS) přihlášená ke stejnému Apple účtu a že je zapnutý iCloud.</li>
+  <li><strong>Nahrávání se zastavilo:</strong> na iPhonu a iPadu nechte během nahrávání aplikaci otevřenou. Nedokončené nahrávání můžete znovu spustit v přehledu nahrávání.</li>
+  <li><strong>Došlo místo:</strong> videa zabírají místo ve vašem iCloud úložišti. Smazáním videa v aplikaci se místo uvolní.</li>
+</ul>
+<p>Dotazy a problémy: <a href="mailto:polak@aequoris.cz">polak@aequoris.cz</a></p>
+
+<h2 id="soukromi">Zásady ochrany osobních údajů</h2>
+<p class="muted">Platné od 25. 12. 2026</p>
+<p><strong>Neshromažďujeme žádné osobní údaje.</strong> Videotéka nemá vlastní server, nepoužívá analytiku, reklamu ani sledování a s nikým nesdílí žádná data.</p>
+<ul>
+  <li><strong>Vaše videa</strong> a jejich názvy, popisy, náhledy a pozice přehrávání se ukládají výhradně do <em>soukromé databáze iCloudu</em> vašeho Apple účtu. Přístup k nim máte jen vy. Nemá ho autor aplikace ani ostatní uživatelé.</li>
+  <li>Před nahráním se videa <strong>šifrují přímo ve vašem zařízení</strong> (AES-256). Šifrovací klíč i popisné údaje jsou uložené v end-to-end šifrovaných polích iCloudu.</li>
+  <li>Na zařízení se ukládá jen dočasná mezipaměť (náhledy a části videí). Mezipaměť můžete kdykoli smazat v nastavení aplikace. Při změně Apple účtu se smaže automaticky.</li>
+  <li>Pro ukládání dat se uplatňují <a href="https://www.apple.com/legal/privacy/">zásady ochrany soukromí společnosti Apple</a> pro iCloud.</li>
+  <li>Svá data smažete smazáním videí v aplikaci nebo v nastavení iCloudu (Spravovat úložiště → Videotéka).</li>
+</ul>
+<p>Kontakt správce: <a href="mailto:polak@aequoris.cz">polak@aequoris.cz</a></p>
+</main>
+</body>
+</html>
